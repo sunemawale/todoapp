@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <div class="container" id="auth-section">
+    <h2 id="auth-title">Login</h2>
+    <form id="auth-form">
+      <input type="text" id="auth-username" placeholder="Email or Username" required />
+      <input type="password" id="auth-password" placeholder="Password" required />
+      <button type="submit" id="auth-btn">Login</button>
+      <p id="auth-toggle">Don't have an account? <span>Sign Up</span></p>
+    </form>
+  </div>
+
+ 
+  <div class="container hidden" id="name-section">
+    <h2>Enter Your Name</h2>
+    <form id="name-form">
+      <input type="text" id="username" placeholder="Your name" required />
+      <button type="submit">Continue</button>
+    </form>
+  </div>
+
+ 
+  <div class="container hidden" id="todo-section">
+    <header>
+      <h2>Welcome, <span id="display-user"></span></h2>
+      <button id="logout">Logout</button>
+    </header>
+
+    <form id="task-form">
+  <input type="text" id="task-title" placeholder="Task Title" required />
+
+  <textarea id="task-desc" placeholder="Task Description (optional)" rows="2"></textarea>
+
+  <input type="date" id="task-date" required />
+  <input type="time" id="task-start" required />
+  <input type="time" id="task-end" required />
+
+  <select id="task-priority">
+    <option value="" disabled selected>Priority</option>
+    <option value="High">🔥 High</option>
+    <option value="Medium">🌟 Medium</option>
+    <option value="Low">🟢 Low</option>
+  </select>
+
+  <select id="task-category">
+    <option value="" disabled selected>Task Category</option>
+    <option value="Personal">Personal</option>
+    <option value="Work">Work</option>
+    <option value="Study">Study</option>
+    <option value="Fitness">Fitness</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <label>
+    <input type="checkbox" id="task-reminder" />
+    Set Reminder
+  </label>
+
+  <button type="submit">➕ Add Task</button>
+</form>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
